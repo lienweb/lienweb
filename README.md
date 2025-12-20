@@ -12,6 +12,10 @@
 - 2025/09 🥉 3rd place at [Sui Taipei Dev Hackathon](https://x.com/VisionM_F/status/1967287863831380271)
 - Open source project
 
+**[TaipeiChat](https://github.com/lienweb/taipeichat)**
+
+- 2025/11 🥉 3rd place at [Sui Taipei Bootcamp Hackathon](https://x.com/VisionM_F/status/1995295935593914774)
+
 ---
 
 <!-- readme stats -->
