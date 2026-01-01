@@ -16,6 +16,10 @@
 
 - 2025/11 🥉 3rd place at [Sui Taipei Bootcamp Hackathon](https://x.com/VisionM_F/status/1995295935593914774)
 
+**[WanderTrip Planner](https://github.com/lienweb/wandertrip-planner)**
+
+- 2025/12 🏆 Winner of [Taipei Vibe Coding Competition](https://www.linkedin.com/posts/activity-7412096461108076544-eqsh?utm_source=share&utm_medium=member_desktop&rcm=ACoAAB--lDIBTulv_RZ2aI2p2-GGswKirCBsZ6c)
+
 ---
 
 <!-- readme stats -->
